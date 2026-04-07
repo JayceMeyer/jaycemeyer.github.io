@@ -1,3 +1,4 @@
+import lexiconLairImg from "/assets/Lexicon_Lair.png";
 import sRattsImg from "/assets/SRatts_Fine_Art.png";
 import trailMapImg from "/assets/Trail_Map.png";
 import candyGalleryImg from "/assets/Candy_Gallery.png";
@@ -32,7 +33,7 @@ export function PortfolioPage() {
                             <p>I'm currently the <strong>project lead and senior engineer</strong> for the
                                 National Park Service internal web-app used by the Office of
                                 Public Health. I design, architect, build, and maintain the full
-                                software stack for this application serving <strong>over 250 active users</strong>.
+                                software stack for this application serving <strong>over 500 active users</strong>.
                                 I also train and assist new developers joining the project.</p>
                             
                             <div className="tech-stack">
@@ -65,6 +66,13 @@ export function PortfolioPage() {
 
                 <div className="projects-grid">
                     <h5>Featured Projects</h5>
+                    <PortfolioItem
+                        title="Lexicon Lair (2026)"
+                        text="A game marketplace, builder, and player for interactive fiction (text-based games). (Written in React.js)"
+                        cardHref="https://lexiconlair.com/"
+                        cardImgSrc={lexiconLairImg}
+                        cardAltText="lexicon lair image" />
+
                     <PortfolioItem
                         title="S. Ratts Fine Art (2025)"
                         text="A custom designed webpage showcasing artwork by Shannon Ratts. (Written in React.js)"
