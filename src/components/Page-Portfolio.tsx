@@ -1,3 +1,4 @@
+import lawnmowerImg from "/assets/Lawnmower.png";
 import lexiconLairImg from "/assets/Lexicon_Lair.png";
 import sRattsImg from "/assets/SRatts_Fine_Art.png";
 import trailMapImg from "/assets/Trail_Map.png";
@@ -66,6 +67,13 @@ export function PortfolioPage() {
 
                 <div className="projects-grid">
                     <h5>Featured Projects</h5>
+                    <PortfolioItem
+                        title="lawnmower. (2026)"
+                        text="A top-down pixel-art puzzle-action game: mow every blade of grass while your mower never stops moving. Mobile-first, shipped to iOS and Android. (Written in TypeScript - Phaser)"
+                        cardHref="https://playlawnmower.com/"
+                        cardImgSrc={lawnmowerImg}
+                        cardAltText="lawnmower image" />
+
                     <PortfolioItem
                         title="Lexicon Lair (2026)"
                         text="A game marketplace, builder, and player for interactive fiction (text-based games). (Written in React.js)"
